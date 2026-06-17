@@ -18,7 +18,6 @@ For this reason, a `/placeterrain undo` command exists to undo structure placeme
 
 ```
 /placeterrain structure <structure_id> [pos] [size]
-/placeterrain undo
 ```
 
 - `<structure_id>` is any currently loaded structure registry id (e.g. `minecraft:village_plains` or `terralith:fortified_village`),
