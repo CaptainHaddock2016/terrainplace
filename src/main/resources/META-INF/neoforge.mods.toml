@@ -1,12 +1,14 @@
 modLoader="javafml"
 loaderVersion="[4,)"
 license="${mod_license}"
+issueTrackerURL="https://github.com/CaptainHaddock2016/terrainplace/issues"
 
 [[mods]]
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
 authors="${mod_authors}"
+displayURL="https://github.com/CaptainHaddock2016/terrainplace"
 description='''
 Adds /placeterrain, a version of the vanilla "/place structure" command that snaps
 structures onto the world's REAL terrain heightmap instead of the seed-predicted
@@ -17,13 +19,13 @@ the actual blocks, so vanilla /place leaves structures floating or buried.
 [[dependencies.${mod_id}]]
 modId="neoforge"
 type="required"
-versionRange="[21.1.0,)"
+versionRange="[${neo_version},)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.${mod_id}]]
 modId="minecraft"
 type="required"
-versionRange="[1.21.1,1.22)"
+versionRange="[${minecraft_version},)"
 ordering="NONE"
 side="BOTH"

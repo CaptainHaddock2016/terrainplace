@@ -61,3 +61,8 @@ tasks.named('processResources', ProcessResources).configure {
         expand replaceProperties
     }
 }
+
+// Distribute the license with the compiled mod.
+tasks.named('jar', Jar).configure {
+    from('LICENSE')
+}
